@@ -41,6 +41,6 @@ RAM          : 1.81 GiB / 3.78 GiB
 Swap         : 0.00 GiB / 3.64 GiB
 Load Average : 0.68 0.44 0.45
 Uptime       : 4h 32min 11sec
-
+```
 👨‍💻 Auteur
 Dekenitoha – Développeur et concepteur du projet Moni-C.
